@@ -1,0 +1,22 @@
+{
+  "name": "basa-orak-backend",
+  "version": "3.0.0",
+  "description": "Production Node.js backend server for BASA ORAK 3.0 supporting PhonePe & Firebase integrations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongodb": "^6.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "BASA ORAK",
+  "license": "ISC"
+}
